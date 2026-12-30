@@ -1,0 +1,5 @@
+{
+  "name": "stp",
+  "mounts": {"std": "../.deps/antt/lib", "native": "../.deps/antt/lib/native"},
+  "native-extensions": ["nat"]
+}

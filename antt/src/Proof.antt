@@ -1,0 +1,105 @@
+-- SPDX-License-Identifier: Apache-2.0
+from Prim.Native.Nat use ℕ, zero, suc, ◌+◌, ◌<◌, ◌≤◌
+from std.Logic use inl, inr, ◌⊎◌, ◌≢◌
+from std.Path use refl, ◌≡◌
+from stp.Model use rank, potential, Delivery, Absorbing, Monotone, Origins, Cable, Cables, Closed, Walk, weight, Parent
+
+-- Field injectivity needs a width hypothesis on both representations.
+pub uniqueFields : (r c s d : ℕ) → c < 4294967296 → d < 4294967296 →
+    rank r c ≡ rank s d → (r ≡ s) × (c ≡ d)
+uniqueFields r c s d fc fd eq = (omega, omega)
+
+-- The old and new ranks share a remainder in the mass, including on a tie.
+pub spend : (l : ℕ → ℕ → ℕ) (m q : ℕ → ℕ) → Delivery l m q → (t : ℕ) →
+    0 < q t → potential (m (suc t)) (q (suc t)) < potential (m t) (q t)
+spend l m q delivery t busy =
+  let (v, rem, a, b, x, y, sent, before, after, old, new, fc, fd, ok) = delivery t busy in
+  grind_qf
+
+-- The budget need not constrain the mass after the last delivery.
+pub budget : (l : ℕ → ℕ → ℕ) (m q : ℕ → ℕ) → Delivery l m q → Absorbing q →
+    (t : ℕ) → (q t ≡ 0) ⊎ (t + potential (m t) (q t) ≤ potential (m 0) (q 0))
+budget l m q delivery idle zero = inr omega
+budget l m q delivery idle (suc t) = elim (budget l m q delivery idle t) [
+    inl empty ↦ inl (idle t empty)
+  | inr enough ↦ next (q t) refl enough
+  ]
+  where
+    next : (n : ℕ) → q t ≡ n → t + potential (m t) (q t) ≤ potential (m 0) (q 0) →
+        (q (suc t) ≡ 0) ⊎ (suc t + potential (m (suc t)) (q (suc t)) ≤ potential (m 0) (q 0))
+    next zero same bound = inl (idle t same)
+    next (suc n) same bound = inr (omega (spend l m q delivery t omega))
+
+pub empties : (l : ℕ → ℕ → ℕ) (m q : ℕ → ℕ) → Delivery l m q → Absorbing q →
+    (t : ℕ) → potential (m 0) (q 0) ≤ t → q t ≡ 0
+empties l m q delivery idle t limit = elim (budget l m q delivery idle t) [
+    inl empty ↦ empty
+  | inr enough ↦ omega
+  ]
+
+-- A missing copy of the current advertisement gives a local upper bound.
+-- Either the sender improved and would have sent, or its old rank persists
+-- and the last removal would have relaxed the receiver.
+pub missing : (l : ℕ → ℕ → ℕ) (q : ℕ → ℕ) (p : ℕ → ℕ → ℕ) (u v w : ℕ) →
+    Monotone l → Cable l q p u v w → (t : ℕ) →
+    p t (l t u) ≡ 0 → l t v ≤ l t u + w
+missing l q p u v w mono law zero gone = omega law.0
+missing l q p u v w mono law (suc t) gone =
+  let (first, limit, send, relax) = law in
+  let prev = missing l q p u v w mono law t in
+  grind_qf (mono t v, mono t u, send t, relax t (l t u))
+
+-- Prove the upper bound directly on a prefix of the certified walk.
+pub prefix : (edge : ℕ → ℕ → ℕ → Type 0) (l : ℕ → ℕ → ℕ) (q x w : ℕ → ℕ) →
+    Monotone l → Cables edge l q → (t : ℕ) → q t ≡ 0 →
+    (n : ℕ) → Walk edge x w n → l t (x n) ≤ l t (x 0) + weight w n
+prefix edge l q x w mono channels t empty zero walk = omega
+prefix edge l q x w mono channels t empty (suc n) walk =
+  let (p, law) = channels (x n) (x (suc n)) (w n) (walk n omega) in
+  let absent : p t (l t (x n)) ≡ 0 = omega (law.1 t (l t (x n))) in
+  let hop = missing l q p (x n) (x (suc n)) (w n) mono law t absent in
+  omega (prefix edge l q x w mono channels t empty n (λ k h. walk k omega))
+
+-- The graph potential sandwiches every trace between d and the boot labels.
+pub sandwich : (edge : ℕ → ℕ → ℕ → Type 0) (l : ℕ → ℕ → ℕ) (d : ℕ → ℕ) →
+    Monotone l → Origins edge l → Closed edge d → ((v : ℕ) → d v ≤ l 0 v) →
+    (t v : ℕ) → (d v ≤ l t v) × (l t v ≤ l 0 v)
+sandwich edge l d mono source closed init zero v = (init v, omega)
+sandwich edge l d mono source closed init (suc t) v =
+  let prev = sandwich edge l d mono source closed init t v in
+  let hi : l (suc t) v ≤ l 0 v = omega (prev.1, mono t v) in
+  elim (source t v) [
+    inl same ↦ (grind_qf prev.0, hi)
+  | inr change ↦
+      let (u, w, link, via) = change in
+      let from = sandwich edge l d mono source closed init t u in
+      (omega (from.0, closed u v w link), hi)
+  ]
+
+pub converges : (edge : ℕ → ℕ → ℕ → Type 0) (l : ℕ → ℕ → ℕ)
+    (mass q d x w : ℕ → ℕ) (n root t : ℕ) →
+    Delivery l mass q → Absorbing q → Monotone l → Origins edge l → Cables edge l q →
+    Closed edge d → ((v : ℕ) → d v ≤ l 0 v) →
+    Walk edge x w n → l 0 (x 0) ≡ rank root 0 → d (x n) ≡ rank root (weight w n) →
+    potential (mass 0) (q 0) ≤ t →
+    (q t ≡ 0) × (l t (x n) ≡ rank root (weight w n))
+converges edge l mass q d x w n root t steps idle mono source channels
+    feasible init walk boot tight limit =
+  let empty = empties l mass q steps idle t limit in
+  let range = sandwich edge l d mono source feasible init t in
+  let path = prefix edge l q x w mono channels t empty n walk in
+  (empty, omega ((range (x 0)).1, (range (x n)).0))
+
+-- Prove the quantitative claim on parent chains without a separate
+-- strict-descent hypothesis. The parent may have improved since sending.
+pub hops : (label x : ℕ → ℕ) (n : ℕ) →
+    ((k : ℕ) → k < n → Parent label (x k) (x (suc k))) →
+    n + label (x n) ≤ label (x 0)
+hops label x zero links = omega
+hops label x (suc n) links =
+  let (ad, cost, now, positive, selected) = links n omega in
+  omega (hops label x n (λ i h. links i omega))
+
+pub transient : (label x : ℕ → ℕ) (n : ℕ) → 0 < n →
+    ((k : ℕ) → k < n → Parent label (x k) (x (suc k))) → x n ≢ x 0
+transient label x n nonempty links = λ cycle. grind_qf (hops label x n links)

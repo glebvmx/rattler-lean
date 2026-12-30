@@ -1,0 +1,62 @@
+-- SPDX-License-Identifier: Apache-2.0
+-- Adapted from glebvmx/rattler-stp d36007bd, convergence/{specs,proofs}.
+-- Standalone signature: no generated Rattle modules or proof imports.
+from Prim.Native.Nat use ℕ, zero, suc, ◌+◌, ◌*◌, ◌<◌, ◌≤◌
+from native.Bool use eqb, leb, ltb
+from std.Bool use Bool, true, cond, ◌&&◌
+from std.Logic use ◌⊎◌
+from std.Path use ◌≡◌
+
+abbrev pub rank : ℕ → ℕ → ℕ
+rank r c = r * 4294967296 + c
+
+abbrev pub potential : ℕ → ℕ → ℕ
+potential m q = m * 256 + q
+
+abbrev pub accounts : ℕ → ℕ → ℕ → ℕ → ℕ → ℕ → ℕ → Bool
+accounts a b x y q r k =
+  ltb 0 q && leb k 255 && eqb (r + 1) (q + k) &&
+  cond (eqb a x) (cond (eqb b y) (eqb k 0) (ltb y b)) (ltb x a)
+
+abbrev pub Delivery : (ℕ → ℕ → ℕ) → (ℕ → ℕ) → (ℕ → ℕ) → Type 0
+Delivery l mass q = (t : ℕ) → 0 < q t →
+    (v : ℕ) × (rest : ℕ) × (a : ℕ) × (b : ℕ) × (x : ℕ) × (y : ℕ) × (sent : ℕ) ×
+    (mass t ≡ rest + l t v) × (mass (suc t) ≡ rest + l (suc t) v) ×
+    (l t v ≡ rank a b) × (l (suc t) v ≡ rank x y) ×
+    (b < 4294967296) × (y < 4294967296) × (accounts a b x y (q t) (q (suc t)) sent ≡ true)
+
+abbrev pub Absorbing : (ℕ → ℕ) → Type 0
+Absorbing q = (t : ℕ) → q t ≡ 0 → q (suc t) ≡ 0
+
+abbrev pub Monotone : (ℕ → ℕ → ℕ) → Type 0
+Monotone l = (t u : ℕ) → l (suc t) u ≤ l t u
+
+abbrev pub Origins : (ℕ → ℕ → ℕ → Type 0) → (ℕ → ℕ → ℕ) → Type 0
+Origins edge l = (t v : ℕ) → (l (suc t) v ≡ l t v) ⊎
+    ((u : ℕ) × (w : ℕ) × edge u v w × (l t u + w ≤ l (suc t) v))
+
+abbrev pub Cable : (ℕ → ℕ → ℕ) → (ℕ → ℕ) → (ℕ → ℕ → ℕ) → ℕ → ℕ → ℕ → Type 0
+Cable l q p u v w =
+    (0 < p 0 (l 0 u)) ×
+    ((t a : ℕ) → p t a ≤ q t) ×
+    ((t : ℕ) → l (suc t) u < l t u → l (suc t) u < l (suc t) v →
+      0 < p (suc t) (l (suc t) u)) ×
+    ((t a : ℕ) → 0 < p t a → p (suc t) a ≡ 0 → l (suc t) v ≤ a + w)
+
+abbrev pub Cables : (ℕ → ℕ → ℕ → Type 0) → (ℕ → ℕ → ℕ) → (ℕ → ℕ) → Type 0
+Cables edge l q = (u v w : ℕ) → edge u v w →
+    (p : ℕ → ℕ → ℕ) × Cable l q p u v w
+
+abbrev pub Closed : (ℕ → ℕ → ℕ → Type 0) → (ℕ → ℕ) → Type 0
+Closed edge d = (u v w : ℕ) → edge u v w → d v ≤ d u + w
+
+abbrev pub Walk : (ℕ → ℕ → ℕ → Type 0) → (ℕ → ℕ) → (ℕ → ℕ) → ℕ → Type 0
+Walk edge x w n = (k : ℕ) → k < n → edge (x k) (x (suc k)) (w k)
+
+abbrev pub weight : (ℕ → ℕ) → ℕ → ℕ
+weight w zero = 0
+weight w (suc n) = weight w n + w n
+
+abbrev pub Parent : (ℕ → ℕ) → ℕ → ℕ → Type 0
+Parent label v u =
+    (ad : ℕ) × (cost : ℕ) × (label u ≤ ad) × (0 < cost) × (label v ≡ ad + cost)
