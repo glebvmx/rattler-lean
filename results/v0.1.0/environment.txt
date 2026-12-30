@@ -1,0 +1,24 @@
+Linux 6.12.122+deb13-amd64 x86_64
+Architecture:                            x86_64
+CPU(s):                                  24
+Model name:                              AMD Ryzen 9 5900X 12-Core Processor
+Thread(s) per core:                      2
+Core(s) per socket:                      12
+MemTotal:       65768728 kB
+Logical CPU 11
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
+go version go1.27.5 linux/amd64
+58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+lean d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490
+lake 2242a9c340f63af2aab8b8475030e2fcffaa3f24a46ce6851747a797e9e6b429
+antt a3e5b8964a827af278d92a51187696cc14af0eaa1f309ee659bd1c45540f8469
+antt-core 610bdd7ae001a945a52f2b4cb34c5cefafabdbf77dacbf0976edfeb58a7dca0a
+go 309fc42328fbde1e2e57f9f464c0114f7c2a87cd9096c054ea7fb258894168c9
+   71 lean/STP/Model.lean
+  133 lean/STP/Proof.lean
+   62 antt/src/Model.antt
+  105 antt/src/Proof.antt
+  371 total
+Lean Lake packages, bytes including Git metadata and builds: 1262641350
+AnTT library sources, bytes: 2509055

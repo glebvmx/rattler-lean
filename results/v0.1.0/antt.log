@@ -1,0 +1,37 @@
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted, 0 rejected, 0 with holes
+src/Proof.antt: 10 declaration(s) admitted, 0 rejected, 0 with holes
+src/Witness.antt: 25 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 4 module(s), 48 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 elaborated); native code enabled (nat: "native-extensions" in the project file): it answered in the checks of 104 kernel item(s) of this library or of what it reaches
+antt-project.json: 1 library checked together: 4 module(s), 48 declaration(s) admitted, 0 not, in 0.35 s
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted, 0 rejected, 0 with holes
+src/Proof.antt: 10 declaration(s) admitted, 0 rejected, 0 with holes
+src/Witness.antt: 25 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 4 module(s), 48 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 elaborated); native code enabled (nat: "native-extensions" in the project file): it answered in the checks of 104 kernel item(s) of this library or of what it reaches
+antt-project.json: 1 library checked together: 4 module(s), 48 declaration(s) admitted, 0 not, in 0.40 s
+kernel: new
+kernel: proved
+"stp.Proof.converges" : (edge : "Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ" → Type 0) → (l : "Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ") → (mass : "Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ") → (q : "Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ") → (d : "Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ") → (x : "Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ") → (w : "Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ") → (n : "Prim.Native.Nat.ℕ") → (root : "Prim.Native.Nat.ℕ") → (t : "Prim.Native.Nat.ℕ") → "stp.Model.Delivery" l mass q → "stp.Model.Absorbing" q → "stp.Model.Monotone" l → "stp.Model.Origins" edge l → "stp.Model.Cables" edge l q → "stp.Model.Closed" edge d → ((v : "Prim.Native.Nat.ℕ") → "Prim.Native.Nat.◌≤◌" (d v) (l (\nat 0) v)) → "stp.Model.Walk" edge x w n → "std.Path.◌≡◌" {0} "Prim.Native.Nat.ℕ" (l (\nat 0) (x (\nat 0))) ("stp.Model.rank" root (\nat 0)) → "std.Path.◌≡◌" {0} "Prim.Native.Nat.ℕ" (d (x n)) ("stp.Model.rank" root ("stp.Model.weight" w n)) → "Prim.Native.Nat.◌≤◌" ("stp.Model.potential" (mass (\nat 0)) (q (\nat 0))) t → "std.Path.◌≡◌" {0} "Prim.Native.Nat.ℕ" (q t) (\nat 0) × "std.Path.◌≡◌" {0} "Prim.Native.Nat.ℕ" (l t (x n)) ("stp.Model.rank" root ("stp.Model.weight" w n))
+-- it rests on 197 other items; items that took an answer from native code: 31; axioms: none
+passed
+kernel: new
+kernel: proved
+"stp.Proof.transient" : (label : "Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ") → (x : "Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ") → (n : "Prim.Native.Nat.ℕ") → "Prim.Native.Nat.◌<◌" (\nat 0) n → ((k : "Prim.Native.Nat.ℕ") → "Prim.Native.Nat.◌<◌" k n → "stp.Model.Parent" label (x k) (x ("Prim.Native.Nat.suc" k))) → "std.Logic.◌≢◌" {0} "Prim.Native.Nat.ℕ" (x n) (x (\nat 0))
+-- it rests on 139 other items; items that took an answer from native code: 5; axioms: none
+passed
+kernel: new
+kernel: proved
+"stp.Proof.uniqueFields" : (r : "Prim.Native.Nat.ℕ") → (c : "Prim.Native.Nat.ℕ") → (s : "Prim.Native.Nat.ℕ") → (d : "Prim.Native.Nat.ℕ") → "Prim.Native.Nat.◌<◌" c (\nat 4294967296) → "Prim.Native.Nat.◌<◌" d (\nat 4294967296) → "std.Path.◌≡◌" {0} "Prim.Native.Nat.ℕ" ("stp.Model.rank" r c) ("stp.Model.rank" s d) → "std.Path.◌≡◌" {0} "Prim.Native.Nat.ℕ" r s × "std.Path.◌≡◌" {0} "Prim.Native.Nat.ℕ" c d
+-- it rests on 137 other items; items that took an answer from native code: 3; axioms: none
+passed
+kernel: new
+kernel: proved
+"stp.Witness.two-bridge" : (t : "Prim.Native.Nat.ℕ") → "Prim.Native.Nat.◌≤◌" ("stp.Model.potential" ("stp.Witness.mass" (\nat 0)) ("stp.Witness.queue" (\nat 0))) t → "std.Path.◌≡◌" {0} "Prim.Native.Nat.ℕ" ("stp.Witness.queue" t) (\nat 0) × "std.Path.◌≡◌" {0} "Prim.Native.Nat.ℕ" ("stp.Witness.label" t (\nat 1)) ("stp.Model.rank" (\nat 0) (\nat 1))
+-- it rests on 241 other items; items that took an answer from native code: 63; axioms: none
+passed
+BadTie rejected at bad-tie
+BadDrop rejected at bad-drop
+BadRise rejected at bad-rise
+BadZero rejected at bad-zero
+BadOverflow rejected at bad-overflow

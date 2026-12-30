@@ -1,0 +1,47 @@
+✔ [1463/1472] Built STP.Model (468ms)
+✔ [1465/1472] Built STP.Proof (577ms)
+✔ [1467/1472] Built STP.Witness (531ms)
+✔ [1469/1472] Built STP (392ms)
+ℹ [1471/1472] Built STP.Audit (638ms)
+info: STP/Audit.lean:4:0: STP.converges (edge : STP.Edge) (l : STP.Trace) (mass q d x w : STP.Series) (n root t : ℕ)
+  (steps : STP.Delivery l mass q) (idle : STP.Absorbing q) (mono : STP.Monotone l) (origins : STP.Origins edge l)
+  (cables : STP.Cables edge l q) (feasible : STP.Closed edge d) (initial : ∀ (v : ℕ), d v ≤ l 0 v)
+  (path : STP.Walk edge x w n) (start : l 0 (x 0) = STP.rank root 0) (tight : d (x n) = STP.rank root (STP.weight w n))
+  (late : STP.potential (mass 0) (q 0) ≤ t) : q t = 0 ∧ l t (x n) = STP.rank root (STP.weight w n)
+info: STP/Audit.lean:5:0: STP.transient (label x : STP.Series) (n : ℕ) (positive : 0 < n)
+  (parents : ∀ k < n, STP.Parent label (x k) (x (k + 1))) : x n ≠ x 0
+info: STP/Audit.lean:6:0: STP.uniqueFields {r c s d : ℕ} (hc : c < 4294967296) (hd : d < 4294967296) (h : STP.rank r c = STP.rank s d) :
+  r = s ∧ c = d
+info: STP/Audit.lean:7:0: STP.Pair.settles (t : ℕ) (late : STP.potential (STP.Pair.mass 0) (STP.Pair.q 0) ≤ t) :
+  STP.Pair.q t = 0 ∧ STP.Pair.labels t 1 = 1
+info: STP/Audit.lean:8:0: 'STP.converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: STP/Audit.lean:9:0: 'STP.transient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: STP/Audit.lean:10:0: 'STP.uniqueFields' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: STP/Audit.lean:11:0: 'STP.Pair.settles' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: STP/Audit.lean:12:0: 'STP.Fixtures.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: STP/Audit.lean:13:0: 'STP.Fixtures.parallel' does not depend on any axioms
+info: STP/Audit.lean:14:0: 'STP.Fixtures.boundary' does not depend on any axioms
+Build completed successfully (1472 jobs).
+STP.converges (edge : STP.Edge) (l : STP.Trace) (mass q d x w : STP.Series) (n root t : ℕ)
+  (steps : STP.Delivery l mass q) (idle : STP.Absorbing q) (mono : STP.Monotone l) (origins : STP.Origins edge l)
+  (cables : STP.Cables edge l q) (feasible : STP.Closed edge d) (initial : ∀ (v : ℕ), d v ≤ l 0 v)
+  (path : STP.Walk edge x w n) (start : l 0 (x 0) = STP.rank root 0) (tight : d (x n) = STP.rank root (STP.weight w n))
+  (late : STP.potential (mass 0) (q 0) ≤ t) : q t = 0 ∧ l t (x n) = STP.rank root (STP.weight w n)
+STP.transient (label x : STP.Series) (n : ℕ) (positive : 0 < n)
+  (parents : ∀ k < n, STP.Parent label (x k) (x (k + 1))) : x n ≠ x 0
+STP.uniqueFields {r c s d : ℕ} (hc : c < 4294967296) (hd : d < 4294967296) (h : STP.rank r c = STP.rank s d) :
+  r = s ∧ c = d
+STP.Pair.settles (t : ℕ) (late : STP.potential (STP.Pair.mass 0) (STP.Pair.q 0) ≤ t) :
+  STP.Pair.q t = 0 ∧ STP.Pair.labels t 1 = 1
+'STP.converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'STP.transient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'STP.uniqueFields' depends on axioms: [propext, Classical.choice, Quot.sound]
+'STP.Pair.settles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'STP.Fixtures.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'STP.Fixtures.parallel' does not depend on any axioms
+'STP.Fixtures.boundary' does not depend on any axioms
+BadTie rejected at the expected false proposition
+BadDrop rejected at the expected false proposition
+BadRise rejected at the expected false proposition
+BadZero rejected at the expected false proposition
+BadOverflow rejected at the expected false proposition

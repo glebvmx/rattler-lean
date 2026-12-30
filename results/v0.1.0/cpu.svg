@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 408" role="img" aria-labelledby="title desc">
+<title id="title">CPU time (ms)</title>
+<desc id="desc">Median bars with p95 markers. Each row has 20 samples. All bars share a linear scale starting at zero.</desc>
+<rect width="900" height="408" rx="14" fill="#f8fafc"/>
+<g font-family="system-ui, sans-serif" font-size="16" fill="#142339">
+<text x="26" y="40" font-size="24" font-weight="650">CPU time (ms)</text>
+<text x="874" y="38" font-size="15" text-anchor="end" fill="#475569">n = 20 per row</text>
+<path d="M26 57H874 M26 189H874 M26 289H874" stroke="#cbd5e1"/>
+<g fill="#475569" font-size="14">
+<text x="26" y="83">Mode</text>
+<text x="112" y="83">Tool</text>
+<text x="192" y="83">Bar = median · dot = p95</text>
+<text x="751" y="83" text-anchor="end">Median</text>
+<text x="874" y="83" text-anchor="end">p95</text>
+</g>
+<path d="M192 96V384 M302 96V384 M412 96V384 M522 96V384 M632 96V384" stroke="#e2e8f0"/>
+<text x="26" y="144" font-weight="600">cold</text>
+<g transform="translate(0 119)">
+<text x="112" y="5" fill="#1d4ed8" font-weight="600">Lean 4</text>
+<rect x="192" y="-8" width="378.811" height="16" rx="2" fill="#1d4ed8"/>
+<line x1="570.811" x2="632.000" stroke="#1d4ed8" stroke-width="2"/>
+<circle cx="632.000" r="5" stroke="#f8fafc" stroke-width="1.5" fill="#1d4ed8"/>
+<g text-anchor="end" font-family="monospace">
+<text x="751" y="5">1246.831</text>
+<text x="874" y="5">1448.230</text>
+</g>
+</g>
+<g transform="translate(0 159)">
+<text x="112" y="5" fill="#047857" font-weight="600">AnTT</text>
+<rect x="192" y="-8" width="25.317" height="16" rx="2" fill="#047857"/>
+<line x1="217.317" x2="221.097" stroke="#047857" stroke-width="2"/>
+<circle cx="221.097" r="5" stroke="#f8fafc" stroke-width="1.5" fill="#047857"/>
+<g text-anchor="end" font-family="monospace">
+<text x="751" y="5">83.330</text>
+<text x="874" y="5">95.770</text>
+</g>
+</g>
+<text x="26" y="244" font-weight="600">warm</text>
+<g transform="translate(0 219)">
+<text x="112" y="5" fill="#1d4ed8" font-weight="600">Lean 4</text>
+<rect x="192" y="-8" width="235.537" height="16" rx="2" fill="#1d4ed8"/>
+<line x1="427.537" x2="459.516" stroke="#1d4ed8" stroke-width="2"/>
+<circle cx="459.516" r="5" stroke="#f8fafc" stroke-width="1.5" fill="#1d4ed8"/>
+<g text-anchor="end" font-family="monospace">
+<text x="751" y="5">775.254</text>
+<text x="874" y="5">880.510</text>
+</g>
+</g>
+<g transform="translate(0 259)">
+<text x="112" y="5" fill="#047857" font-weight="600">AnTT</text>
+<rect x="192" y="-8" width="24.516" height="16" rx="2" fill="#047857"/>
+<line x1="216.516" x2="218.914" stroke="#047857" stroke-width="2"/>
+<circle cx="218.914" r="5" stroke="#f8fafc" stroke-width="1.5" fill="#047857"/>
+<g text-anchor="end" font-family="monospace">
+<text x="751" y="5">80.692</text>
+<text x="874" y="5">88.586</text>
+</g>
+</g>
+<text x="26" y="344" font-weight="600">cached</text>
+<g transform="translate(0 319)">
+<text x="112" y="5" fill="#1d4ed8" font-weight="600">Lean 4</text>
+<rect x="192" y="-8" width="167.828" height="16" rx="2" fill="#1d4ed8"/>
+<line x1="359.828" x2="378.503" stroke="#1d4ed8" stroke-width="2"/>
+<circle cx="378.503" r="5" stroke="#f8fafc" stroke-width="1.5" fill="#1d4ed8"/>
+<g text-anchor="end" font-family="monospace">
+<text x="751" y="5">552.394</text>
+<text x="874" y="5">613.862</text>
+</g>
+</g>
+<g transform="translate(0 359)">
+<text x="112" y="5" fill="#047857" font-weight="600">AnTT</text>
+<rect x="192" y="-8" width="10.487" height="16" rx="2" fill="#047857"/>
+<line x1="202.487" x2="204.533" stroke="#047857" stroke-width="2"/>
+<circle cx="204.533" r="5" stroke="#f8fafc" stroke-width="1.5" fill="#047857"/>
+<g text-anchor="end" font-family="monospace">
+<text x="751" y="5">34.517</text>
+<text x="874" y="5">41.251</text>
+</g>
+</g>
+</g>
+</svg>

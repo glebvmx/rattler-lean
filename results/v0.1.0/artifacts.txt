@@ -1,0 +1,8 @@
+47360 obj/STP/Model.olean
+14360 obj/STP/Model.olean.private
+6488 obj/STP/Model.olean.server
+22048 obj/STP/Proof.olean
+340240 obj/STP/Proof.olean.private
+3608 obj/STP/Proof.olean.server
+17412 cache/stp.Model.oantt
+62062 cache/stp.Proof.oantt
