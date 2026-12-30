@@ -1,0 +1,420 @@
+2026/12/30 23:38:43 round 1/20 release proof
+2026/12/30 23:38:44 round 1/20 core imports
+2026/12/30 23:38:45 round 1/20 antt proof
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt: 10 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 23 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 1243 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 2 of the unchanged module(s) not opened: this run's kernel saw none of their 75 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in the checks of 27 kernel item(s) of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 23 declaration(s) admitted, 0 not, in 0.07 s
+2026/12/30 23:38:45 round 1/20 matched imports
+2026/12/30 23:38:46 round 1/20 init imports
+2026/12/30 23:38:47 round 1/20 matched proof
+2026/12/30 23:38:48 round 1/20 release imports
+2026/12/30 23:38:49 round 1/20 omega imports
+2026/12/30 23:38:50 round 1/20 core proof
+2026/12/30 23:38:50 round 1/20 antt imports
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt:1:26: warning: 24 names that this file's `use` lines bring in are used by nothing in it: `ℕ`, `zero`, `suc` and 21 more: take them off those lines (`antt check src/Proof.antt` says where)
+src/Proof.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 13 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 283 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 8 of the unchanged module(s) not opened: this run's kernel saw none of their 1035 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in none of the checks by which this session admitted an item of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 13 declaration(s) admitted, 0 not, in 0.03 s
+2026/12/30 23:38:51 round 2/20 antt imports
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt:1:26: warning: 24 names that this file's `use` lines bring in are used by nothing in it: `ℕ`, `zero`, `suc` and 21 more: take them off those lines (`antt check src/Proof.antt` says where)
+src/Proof.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 13 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 283 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 8 of the unchanged module(s) not opened: this run's kernel saw none of their 1035 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in none of the checks by which this session admitted an item of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 13 declaration(s) admitted, 0 not, in 0.03 s
+2026/12/30 23:38:52 round 2/20 core proof
+2026/12/30 23:38:53 round 2/20 omega imports
+2026/12/30 23:38:53 round 2/20 release imports
+2026/12/30 23:38:54 round 2/20 matched proof
+2026/12/30 23:38:56 round 2/20 init imports
+2026/12/30 23:38:57 round 2/20 matched imports
+2026/12/30 23:38:58 round 2/20 antt proof
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt: 10 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 23 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 1243 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 2 of the unchanged module(s) not opened: this run's kernel saw none of their 75 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in the checks of 27 kernel item(s) of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 23 declaration(s) admitted, 0 not, in 0.07 s
+2026/12/30 23:38:59 round 2/20 core imports
+2026/12/30 23:38:59 round 2/20 release proof
+2026/12/30 23:39:01 round 3/20 core imports
+2026/12/30 23:39:01 round 3/20 antt proof
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt: 10 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 23 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 1243 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 2 of the unchanged module(s) not opened: this run's kernel saw none of their 75 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in the checks of 27 kernel item(s) of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 23 declaration(s) admitted, 0 not, in 0.07 s
+2026/12/30 23:39:02 round 3/20 matched imports
+2026/12/30 23:39:03 round 3/20 init imports
+2026/12/30 23:39:03 round 3/20 matched proof
+2026/12/30 23:39:05 round 3/20 release imports
+2026/12/30 23:39:06 round 3/20 omega imports
+2026/12/30 23:39:06 round 3/20 core proof
+2026/12/30 23:39:07 round 3/20 antt imports
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt:1:26: warning: 24 names that this file's `use` lines bring in are used by nothing in it: `ℕ`, `zero`, `suc` and 21 more: take them off those lines (`antt check src/Proof.antt` says where)
+src/Proof.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 13 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 283 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 8 of the unchanged module(s) not opened: this run's kernel saw none of their 1035 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in none of the checks by which this session admitted an item of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 13 declaration(s) admitted, 0 not, in 0.03 s
+2026/12/30 23:39:08 round 3/20 release proof
+2026/12/30 23:39:09 round 4/20 release proof
+2026/12/30 23:39:10 round 4/20 antt imports
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt:1:26: warning: 24 names that this file's `use` lines bring in are used by nothing in it: `ℕ`, `zero`, `suc` and 21 more: take them off those lines (`antt check src/Proof.antt` says where)
+src/Proof.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 13 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 283 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 8 of the unchanged module(s) not opened: this run's kernel saw none of their 1035 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in none of the checks by which this session admitted an item of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 13 declaration(s) admitted, 0 not, in 0.03 s
+2026/12/30 23:39:10 round 4/20 core proof
+2026/12/30 23:39:11 round 4/20 omega imports
+2026/12/30 23:39:12 round 4/20 release imports
+2026/12/30 23:39:13 round 4/20 matched proof
+2026/12/30 23:39:14 round 4/20 init imports
+2026/12/30 23:39:15 round 4/20 matched imports
+2026/12/30 23:39:16 round 4/20 antt proof
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt: 10 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 23 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 1243 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 2 of the unchanged module(s) not opened: this run's kernel saw none of their 75 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in the checks of 27 kernel item(s) of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 23 declaration(s) admitted, 0 not, in 0.07 s
+2026/12/30 23:39:16 round 4/20 core imports
+2026/12/30 23:39:17 round 5/20 antt proof
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt: 10 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 23 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 1243 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 2 of the unchanged module(s) not opened: this run's kernel saw none of their 75 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in the checks of 27 kernel item(s) of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 23 declaration(s) admitted, 0 not, in 0.07 s
+2026/12/30 23:39:17 round 5/20 matched imports
+2026/12/30 23:39:18 round 5/20 init imports
+2026/12/30 23:39:19 round 5/20 matched proof
+2026/12/30 23:39:20 round 5/20 release imports
+2026/12/30 23:39:21 round 5/20 omega imports
+2026/12/30 23:39:22 round 5/20 core proof
+2026/12/30 23:39:23 round 5/20 antt imports
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt:1:26: warning: 24 names that this file's `use` lines bring in are used by nothing in it: `ℕ`, `zero`, `suc` and 21 more: take them off those lines (`antt check src/Proof.antt` says where)
+src/Proof.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 13 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 283 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 8 of the unchanged module(s) not opened: this run's kernel saw none of their 1035 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in none of the checks by which this session admitted an item of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 13 declaration(s) admitted, 0 not, in 0.03 s
+2026/12/30 23:39:23 round 5/20 release proof
+2026/12/30 23:39:24 round 5/20 core imports
+2026/12/30 23:39:25 round 6/20 core imports
+2026/12/30 23:39:25 round 6/20 release proof
+2026/12/30 23:39:27 round 6/20 antt imports
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt:1:26: warning: 24 names that this file's `use` lines bring in are used by nothing in it: `ℕ`, `zero`, `suc` and 21 more: take them off those lines (`antt check src/Proof.antt` says where)
+src/Proof.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 13 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 283 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 8 of the unchanged module(s) not opened: this run's kernel saw none of their 1035 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in none of the checks by which this session admitted an item of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 13 declaration(s) admitted, 0 not, in 0.03 s
+2026/12/30 23:39:27 round 6/20 core proof
+2026/12/30 23:39:28 round 6/20 omega imports
+2026/12/30 23:39:29 round 6/20 release imports
+2026/12/30 23:39:30 round 6/20 matched proof
+2026/12/30 23:39:31 round 6/20 init imports
+2026/12/30 23:39:31 round 6/20 matched imports
+2026/12/30 23:39:32 round 6/20 antt proof
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt: 10 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 23 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 1243 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 2 of the unchanged module(s) not opened: this run's kernel saw none of their 75 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in the checks of 27 kernel item(s) of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 23 declaration(s) admitted, 0 not, in 0.07 s
+2026/12/30 23:39:33 round 7/20 matched imports
+2026/12/30 23:39:34 round 7/20 init imports
+2026/12/30 23:39:34 round 7/20 matched proof
+2026/12/30 23:39:35 round 7/20 release imports
+2026/12/30 23:39:36 round 7/20 omega imports
+2026/12/30 23:39:37 round 7/20 core proof
+2026/12/30 23:39:38 round 7/20 antt imports
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt:1:26: warning: 24 names that this file's `use` lines bring in are used by nothing in it: `ℕ`, `zero`, `suc` and 21 more: take them off those lines (`antt check src/Proof.antt` says where)
+src/Proof.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 13 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 283 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 8 of the unchanged module(s) not opened: this run's kernel saw none of their 1035 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in none of the checks by which this session admitted an item of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 13 declaration(s) admitted, 0 not, in 0.03 s
+2026/12/30 23:39:38 round 7/20 release proof
+2026/12/30 23:39:40 round 7/20 core imports
+2026/12/30 23:39:40 round 7/20 antt proof
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt: 10 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 23 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 1243 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 2 of the unchanged module(s) not opened: this run's kernel saw none of their 75 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in the checks of 27 kernel item(s) of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 23 declaration(s) admitted, 0 not, in 0.07 s
+2026/12/30 23:39:41 round 8/20 antt proof
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt: 10 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 23 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 1243 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 2 of the unchanged module(s) not opened: this run's kernel saw none of their 75 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in the checks of 27 kernel item(s) of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 23 declaration(s) admitted, 0 not, in 0.07 s
+2026/12/30 23:39:41 round 8/20 core imports
+2026/12/30 23:39:42 round 8/20 release proof
+2026/12/30 23:39:43 round 8/20 antt imports
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt:1:26: warning: 24 names that this file's `use` lines bring in are used by nothing in it: `ℕ`, `zero`, `suc` and 21 more: take them off those lines (`antt check src/Proof.antt` says where)
+src/Proof.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 13 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 283 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 8 of the unchanged module(s) not opened: this run's kernel saw none of their 1035 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in none of the checks by which this session admitted an item of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 13 declaration(s) admitted, 0 not, in 0.03 s
+2026/12/30 23:39:44 round 8/20 core proof
+2026/12/30 23:39:45 round 8/20 omega imports
+2026/12/30 23:39:45 round 8/20 release imports
+2026/12/30 23:39:46 round 8/20 matched proof
+2026/12/30 23:39:47 round 8/20 init imports
+2026/12/30 23:39:48 round 8/20 matched imports
+2026/12/30 23:39:49 round 9/20 init imports
+2026/12/30 23:39:49 round 9/20 matched proof
+2026/12/30 23:39:51 round 9/20 release imports
+2026/12/30 23:39:51 round 9/20 omega imports
+2026/12/30 23:39:52 round 9/20 core proof
+2026/12/30 23:39:53 round 9/20 antt imports
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt:1:26: warning: 24 names that this file's `use` lines bring in are used by nothing in it: `ℕ`, `zero`, `suc` and 21 more: take them off those lines (`antt check src/Proof.antt` says where)
+src/Proof.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 13 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 283 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 8 of the unchanged module(s) not opened: this run's kernel saw none of their 1035 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in none of the checks by which this session admitted an item of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 13 declaration(s) admitted, 0 not, in 0.03 s
+2026/12/30 23:39:53 round 9/20 release proof
+2026/12/30 23:39:55 round 9/20 core imports
+2026/12/30 23:39:55 round 9/20 antt proof
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt: 10 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 23 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 1243 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 2 of the unchanged module(s) not opened: this run's kernel saw none of their 75 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in the checks of 27 kernel item(s) of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 23 declaration(s) admitted, 0 not, in 0.07 s
+2026/12/30 23:39:56 round 9/20 matched imports
+2026/12/30 23:39:57 round 10/20 matched imports
+2026/12/30 23:39:58 round 10/20 antt proof
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt: 10 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 23 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 1243 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 2 of the unchanged module(s) not opened: this run's kernel saw none of their 75 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in the checks of 27 kernel item(s) of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 23 declaration(s) admitted, 0 not, in 0.07 s
+2026/12/30 23:39:58 round 10/20 core imports
+2026/12/30 23:39:59 round 10/20 release proof
+2026/12/30 23:40:00 round 10/20 antt imports
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt:1:26: warning: 24 names that this file's `use` lines bring in are used by nothing in it: `ℕ`, `zero`, `suc` and 21 more: take them off those lines (`antt check src/Proof.antt` says where)
+src/Proof.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 13 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 283 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 8 of the unchanged module(s) not opened: this run's kernel saw none of their 1035 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in none of the checks by which this session admitted an item of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 13 declaration(s) admitted, 0 not, in 0.03 s
+2026/12/30 23:40:01 round 10/20 core proof
+2026/12/30 23:40:01 round 10/20 omega imports
+2026/12/30 23:40:02 round 10/20 release imports
+2026/12/30 23:40:04 round 10/20 matched proof
+2026/12/30 23:40:05 round 10/20 init imports
+2026/12/30 23:40:06 round 11/20 matched proof
+2026/12/30 23:40:07 round 11/20 release imports
+2026/12/30 23:40:08 round 11/20 omega imports
+2026/12/30 23:40:08 round 11/20 core proof
+2026/12/30 23:40:09 round 11/20 antt imports
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt:1:26: warning: 24 names that this file's `use` lines bring in are used by nothing in it: `ℕ`, `zero`, `suc` and 21 more: take them off those lines (`antt check src/Proof.antt` says where)
+src/Proof.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 13 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 283 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 8 of the unchanged module(s) not opened: this run's kernel saw none of their 1035 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in none of the checks by which this session admitted an item of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 13 declaration(s) admitted, 0 not, in 0.03 s
+2026/12/30 23:40:10 round 11/20 release proof
+2026/12/30 23:40:11 round 11/20 core imports
+2026/12/30 23:40:13 round 11/20 antt proof
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt: 10 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 23 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 1243 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 2 of the unchanged module(s) not opened: this run's kernel saw none of their 75 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in the checks of 27 kernel item(s) of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 23 declaration(s) admitted, 0 not, in 0.09 s
+2026/12/30 23:40:13 round 11/20 matched imports
+2026/12/30 23:40:14 round 11/20 init imports
+2026/12/30 23:40:15 round 12/20 init imports
+2026/12/30 23:40:16 round 12/20 matched imports
+2026/12/30 23:40:17 round 12/20 antt proof
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt: 10 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 23 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 1243 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 2 of the unchanged module(s) not opened: this run's kernel saw none of their 75 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in the checks of 27 kernel item(s) of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 23 declaration(s) admitted, 0 not, in 0.09 s
+2026/12/30 23:40:18 round 12/20 core imports
+2026/12/30 23:40:18 round 12/20 release proof
+2026/12/30 23:40:20 round 12/20 antt imports
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt:1:26: warning: 24 names that this file's `use` lines bring in are used by nothing in it: `ℕ`, `zero`, `suc` and 21 more: take them off those lines (`antt check src/Proof.antt` says where)
+src/Proof.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 13 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 283 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 8 of the unchanged module(s) not opened: this run's kernel saw none of their 1035 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in none of the checks by which this session admitted an item of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 13 declaration(s) admitted, 0 not, in 0.03 s
+2026/12/30 23:40:21 round 12/20 core proof
+2026/12/30 23:40:22 round 12/20 omega imports
+2026/12/30 23:40:23 round 12/20 release imports
+2026/12/30 23:40:24 round 12/20 matched proof
+2026/12/30 23:40:25 round 13/20 release imports
+2026/12/30 23:40:26 round 13/20 omega imports
+2026/12/30 23:40:26 round 13/20 core proof
+2026/12/30 23:40:27 round 13/20 antt imports
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt:1:26: warning: 24 names that this file's `use` lines bring in are used by nothing in it: `ℕ`, `zero`, `suc` and 21 more: take them off those lines (`antt check src/Proof.antt` says where)
+src/Proof.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 13 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 283 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 8 of the unchanged module(s) not opened: this run's kernel saw none of their 1035 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in none of the checks by which this session admitted an item of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 13 declaration(s) admitted, 0 not, in 0.03 s
+2026/12/30 23:40:28 round 13/20 release proof
+2026/12/30 23:40:29 round 13/20 core imports
+2026/12/30 23:40:30 round 13/20 antt proof
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt: 10 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 23 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 1243 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 2 of the unchanged module(s) not opened: this run's kernel saw none of their 75 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in the checks of 27 kernel item(s) of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 23 declaration(s) admitted, 0 not, in 0.07 s
+2026/12/30 23:40:30 round 13/20 matched imports
+2026/12/30 23:40:31 round 13/20 init imports
+2026/12/30 23:40:32 round 13/20 matched proof
+2026/12/30 23:40:33 round 14/20 matched proof
+2026/12/30 23:40:35 round 14/20 init imports
+2026/12/30 23:40:36 round 14/20 matched imports
+2026/12/30 23:40:36 round 14/20 antt proof
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt: 10 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 23 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 1243 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 2 of the unchanged module(s) not opened: this run's kernel saw none of their 75 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in the checks of 27 kernel item(s) of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 23 declaration(s) admitted, 0 not, in 0.07 s
+2026/12/30 23:40:37 round 14/20 core imports
+2026/12/30 23:40:38 round 14/20 release proof
+2026/12/30 23:40:39 round 14/20 antt imports
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt:1:26: warning: 24 names that this file's `use` lines bring in are used by nothing in it: `ℕ`, `zero`, `suc` and 21 more: take them off those lines (`antt check src/Proof.antt` says where)
+src/Proof.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 13 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 283 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 8 of the unchanged module(s) not opened: this run's kernel saw none of their 1035 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in none of the checks by which this session admitted an item of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 13 declaration(s) admitted, 0 not, in 0.03 s
+2026/12/30 23:40:39 round 14/20 core proof
+2026/12/30 23:40:40 round 14/20 omega imports
+2026/12/30 23:40:41 round 14/20 release imports
+2026/12/30 23:40:42 round 15/20 omega imports
+2026/12/30 23:40:42 round 15/20 core proof
+2026/12/30 23:40:43 round 15/20 antt imports
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt:1:26: warning: 24 names that this file's `use` lines bring in are used by nothing in it: `ℕ`, `zero`, `suc` and 21 more: take them off those lines (`antt check src/Proof.antt` says where)
+src/Proof.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 13 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 283 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 8 of the unchanged module(s) not opened: this run's kernel saw none of their 1035 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in none of the checks by which this session admitted an item of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 13 declaration(s) admitted, 0 not, in 0.03 s
+2026/12/30 23:40:44 round 15/20 release proof
+2026/12/30 23:40:45 round 15/20 core imports
+2026/12/30 23:40:46 round 15/20 antt proof
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt: 10 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 23 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 1243 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 2 of the unchanged module(s) not opened: this run's kernel saw none of their 75 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in the checks of 27 kernel item(s) of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 23 declaration(s) admitted, 0 not, in 0.08 s
+2026/12/30 23:40:46 round 15/20 matched imports
+2026/12/30 23:40:47 round 15/20 init imports
+2026/12/30 23:40:48 round 15/20 matched proof
+2026/12/30 23:40:49 round 15/20 release imports
+2026/12/30 23:40:50 round 16/20 release imports
+2026/12/30 23:40:51 round 16/20 matched proof
+2026/12/30 23:40:52 round 16/20 init imports
+2026/12/30 23:40:53 round 16/20 matched imports
+2026/12/30 23:40:54 round 16/20 antt proof
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt: 10 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 23 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 1243 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 2 of the unchanged module(s) not opened: this run's kernel saw none of their 75 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in the checks of 27 kernel item(s) of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 23 declaration(s) admitted, 0 not, in 0.07 s
+2026/12/30 23:40:54 round 16/20 core imports
+2026/12/30 23:40:55 round 16/20 release proof
+2026/12/30 23:40:56 round 16/20 antt imports
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt:1:26: warning: 24 names that this file's `use` lines bring in are used by nothing in it: `ℕ`, `zero`, `suc` and 21 more: take them off those lines (`antt check src/Proof.antt` says where)
+src/Proof.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 13 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 283 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 8 of the unchanged module(s) not opened: this run's kernel saw none of their 1035 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in none of the checks by which this session admitted an item of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 13 declaration(s) admitted, 0 not, in 0.03 s
+2026/12/30 23:40:57 round 16/20 core proof
+2026/12/30 23:40:58 round 16/20 omega imports
+2026/12/30 23:40:58 round 17/20 core proof
+2026/12/30 23:40:59 round 17/20 antt imports
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt:1:26: warning: 24 names that this file's `use` lines bring in are used by nothing in it: `ℕ`, `zero`, `suc` and 21 more: take them off those lines (`antt check src/Proof.antt` says where)
+src/Proof.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 13 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 283 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 8 of the unchanged module(s) not opened: this run's kernel saw none of their 1035 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in none of the checks by which this session admitted an item of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 13 declaration(s) admitted, 0 not, in 0.03 s
+2026/12/30 23:41:00 round 17/20 release proof
+2026/12/30 23:41:01 round 17/20 core imports
+2026/12/30 23:41:02 round 17/20 antt proof
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt: 10 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 23 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 1243 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 2 of the unchanged module(s) not opened: this run's kernel saw none of their 75 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in the checks of 27 kernel item(s) of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 23 declaration(s) admitted, 0 not, in 0.07 s
+2026/12/30 23:41:03 round 17/20 matched imports
+2026/12/30 23:41:04 round 17/20 init imports
+2026/12/30 23:41:04 round 17/20 matched proof
+2026/12/30 23:41:06 round 17/20 release imports
+2026/12/30 23:41:06 round 17/20 omega imports
+2026/12/30 23:41:07 round 18/20 omega imports
+2026/12/30 23:41:08 round 18/20 release imports
+2026/12/30 23:41:09 round 18/20 matched proof
+2026/12/30 23:41:10 round 18/20 init imports
+2026/12/30 23:41:10 round 18/20 matched imports
+2026/12/30 23:41:11 round 18/20 antt proof
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt: 10 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 23 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 1243 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 2 of the unchanged module(s) not opened: this run's kernel saw none of their 75 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in the checks of 27 kernel item(s) of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 23 declaration(s) admitted, 0 not, in 0.08 s
+2026/12/30 23:41:12 round 18/20 core imports
+2026/12/30 23:41:13 round 18/20 release proof
+2026/12/30 23:41:15 round 18/20 antt imports
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt:1:26: warning: 24 names that this file's `use` lines bring in are used by nothing in it: `ℕ`, `zero`, `suc` and 21 more: take them off those lines (`antt check src/Proof.antt` says where)
+src/Proof.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 13 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 283 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 8 of the unchanged module(s) not opened: this run's kernel saw none of their 1035 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in none of the checks by which this session admitted an item of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 13 declaration(s) admitted, 0 not, in 0.03 s
+2026/12/30 23:41:16 round 18/20 core proof
+2026/12/30 23:41:17 round 19/20 antt imports
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt:1:26: warning: 24 names that this file's `use` lines bring in are used by nothing in it: `ℕ`, `zero`, `suc` and 21 more: take them off those lines (`antt check src/Proof.antt` says where)
+src/Proof.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 13 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 283 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 8 of the unchanged module(s) not opened: this run's kernel saw none of their 1035 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in none of the checks by which this session admitted an item of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 13 declaration(s) admitted, 0 not, in 0.03 s
+2026/12/30 23:41:17 round 19/20 release proof
+2026/12/30 23:41:19 round 19/20 core imports
+2026/12/30 23:41:19 round 19/20 antt proof
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt: 10 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 23 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 1243 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 2 of the unchanged module(s) not opened: this run's kernel saw none of their 75 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in the checks of 27 kernel item(s) of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 23 declaration(s) admitted, 0 not, in 0.07 s
+2026/12/30 23:41:20 round 19/20 matched imports
+2026/12/30 23:41:21 round 19/20 init imports
+2026/12/30 23:41:21 round 19/20 matched proof
+2026/12/30 23:41:22 round 19/20 release imports
+2026/12/30 23:41:23 round 19/20 omega imports
+2026/12/30 23:41:24 round 19/20 core proof
+2026/12/30 23:41:25 round 20/20 core proof
+2026/12/30 23:41:26 round 20/20 omega imports
+2026/12/30 23:41:27 round 20/20 release imports
+2026/12/30 23:41:27 round 20/20 matched proof
+2026/12/30 23:41:29 round 20/20 init imports
+2026/12/30 23:41:30 round 20/20 matched imports
+2026/12/30 23:41:31 round 20/20 antt proof
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt: 10 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 23 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 1243 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 2 of the unchanged module(s) not opened: this run's kernel saw none of their 75 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in the checks of 27 kernel item(s) of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 23 declaration(s) admitted, 0 not, in 0.08 s
+2026/12/30 23:41:31 round 20/20 core imports
+2026/12/30 23:41:32 round 20/20 release proof
+2026/12/30 23:41:33 round 20/20 antt imports
+src/Lib.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+src/Model.antt: 13 declaration(s) admitted (unchanged since it was last checked: loaded from the cache, its elaboration taken from it; 14 kernel item(s) admitted on trust, not checked again)
+src/Proof.antt:1:26: warning: 24 names that this file's `use` lines bring in are used by nothing in it: `ℕ`, `zero`, `suc` and 21 more: take them off those lines (`antt check src/Proof.antt` says where)
+src/Proof.antt: 0 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `stp`: 3 module(s) (1 unchanged, loaded from the cache (elaboration taken from it)), 13 declaration(s) admitted, 0 not, with 10 module(s) of its dependencies (10 loaded from the cache (elaboration taken from it)); 283 kernel item(s) of the loaded modules admitted on trust, not checked again (--no-cache checks everything); 8 of the unchanged module(s) not opened: this run's kernel saw none of their 1035 item(s) (--no-cache checks everything); native code enabled (nat: "native-extensions" in the project file): it answered in none of the checks by which this session admitted an item of this library or of what it reaches, and the items admitted on trust had no check in it; 3 module(s) taken from the cache import an extension's module themselves: the runs that cached them, and those that cached what rests on them, checked with native code enabled
+antt-project.json: 1 library checked together: 3 module(s), 13 declaration(s) admitted, 0 not, in 0.03 s

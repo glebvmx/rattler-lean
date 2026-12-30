@@ -1,0 +1,32 @@
+STP.Released.converges (edge : STP.Edge) (l : STP.Trace) (mass q d x w : STP.Series) (n root t : ℕ)
+  (steps : STP.Delivery l mass q) (idle : STP.Absorbing q) (mono : STP.Monotone l) (origins : STP.Origins edge l)
+  (cables : STP.Cables edge l q) (feasible : STP.Closed edge d) (initial : ∀ (v : ℕ), d v ≤ l 0 v)
+  (path : STP.Walk edge x w n) (start : l 0 (x 0) = STP.rank root 0)
+  (tight : d (x n) = STP.rank root (STP.Released.weight w n)) (late : STP.potential (mass 0) (q 0) ≤ t) :
+  q t = 0 ∧ l t (x n) = STP.rank root (STP.Released.weight w n)
+'STP.Released.weight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'STP.Released.converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'STP.uniqueFields' depends on axioms: [propext, Classical.choice, Quot.sound]
+'STP.spend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'STP.drained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'STP.closedAtRest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'STP.preserved' does not depend on any axioms
+'STP.along' depends on axioms: [propext, Classical.choice, Quot.sound]
+'STP.converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'STP.transient' depends on axioms: [propext, Classical.choice, Quot.sound]
+STP.Released.converges (edge : STP.Edge) (l : STP.Trace) (mass q d x w : STP.Series) (n root t : ℕ)
+  (steps : STP.Delivery l mass q) (idle : STP.Absorbing q) (mono : STP.Monotone l) (origins : STP.Origins edge l)
+  (cables : STP.Cables edge l q) (feasible : STP.Closed edge d) (initial : ∀ (v : ℕ), d v ≤ l 0 v)
+  (path : STP.Walk edge x w n) (start : l 0 (x 0) = STP.rank root 0)
+  (tight : d (x n) = STP.rank root (STP.Released.weight w n)) (late : STP.potential (mass 0) (q 0) ≤ t) :
+  q t = 0 ∧ l t (x n) = STP.rank root (STP.Released.weight w n)
+'STP.Released.weight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'STP.Released.converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'STP.uniqueFields' depends on axioms: [propext, Classical.choice, Quot.sound]
+'STP.spend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'STP.drained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'STP.closedAtRest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'STP.preserved' does not depend on any axioms
+'STP.along' depends on axioms: [propext, Classical.choice, Quot.sound]
+'STP.converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'STP.transient' depends on axioms: [propext, Classical.choice, Quot.sound]

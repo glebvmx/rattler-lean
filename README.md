@@ -1,6 +1,6 @@
 # Cross-Verification of Spanning Tree Protocol with Lean 4 and AnTT
 
-[Русский](README.ru.md) · [Theorem](docs/theorem.md) · [Results](results/v0.1.0/summary.md) · [Reproduce](docs/reproduce.md) · [Trust and review](docs/comparison.md)
+[Русский](README.ru.md) · [Theorem](docs/theorem.md) · [Results](results/v0.1.0/summary.md) · [Mathlib experiment](docs/mathlib.md) · [Reproduce](docs/reproduce.md) · [Trust and review](docs/comparison.md)
 
 **How many successful deliveries can a static STP network make before its queues must be empty?** We checked the same conditional bound in [Lean 4 with Mathlib](lean/STP/Proof.lean#L97) and [AnTT](antt/src/Proof.antt#L79). Both proofs also recover the exact rank at the end of a certified path.
 
@@ -27,6 +27,19 @@ We also prove that no nonempty chain of parent pointers in a **single snapshot**
 ![Wall time by verification mode](results/v0.1.0/wall.svg)
 
 These are end-to-end costs for two particular formalizations. Lean imports a portion of Mathlib and starts two processes in the cold case. AnTT loads ten external modules and checks the project in one process. See [CPU, peak RSS and distributions](results/v0.1.0/summary.md), [all samples](results/v0.1.0/samples.csv) and [the comparison](docs/comparison.md).
+
+## How much of the gap comes from Mathlib?
+
+In a second experiment on the same machine, we checked the **same Lean proof text** with and without one Mathlib import. That import added **278.6 ms and 487.4 MiB**, accounting for **47.6% of the wall-time gap and 60.3% of the peak RSS gap** between the released proofs in the new series. Lean also proved that the portable path cost equals the original finite sum.
+
+| Warm check · 20 runs each | Median wall | Median peak RSS |
+|---|---:|---:|
+| Released Lean 4 + Mathlib | 660.2 ms | 862.8 MiB |
+| Portable Lean 4 + Mathlib | 662.4 ms | 864.5 MiB |
+| Portable Lean 4 without Mathlib | 383.8 ms | 377.1 MiB |
+| AnTT | 75.3 ms | 53.8 MiB |
+
+Without Mathlib, Lean took **5.10×** as long and reached **7.02×** the RSS. Much of the memory difference was present before checking any proof declarations. The comparison includes process startup, imports, automation and module output. [What the controls show](docs/mathlib.md) · [All 200 measurements and p95](results/mathlib/summary.md) · [Reproduce](docs/reproduce.md#mathlib-experiment)
 
 ## Check the evidence
 

@@ -1,5 +1,7 @@
 # Comparing the two proofs
 
+The [Mathlib experiment](mathlib.md) revisits the warm measurements with a matched Lean proof, imports-only controls and Linux memory diagnostics. The numbers below refer to the original v0.1.0 series.
+
 ## What the measurements include
 
 The [timed commit](https://github.com/glebvmx/rattler-lean/commit/973d16f2d63d3e47f91a639ef1482fd8d09a7e39) contains the proofs, controls and Go runner. The report was added afterwards so a commit never has to contain its own SHA. The [host record](../results/v0.1.0/environment.txt) gives binary hashes, OS and RAM. The work tree, toolchains, caches and temporary files were on a Kingston NV3. Both checkers used logical CPU 11 with one worker. The test host was shared. Before each sample we measured utilization for half a second and waited for less than 50% host load and 25% on the selected CPU. [137 preflight observations](../results/v0.1.0/load.csv) led to 120 samples. Contention and frequency changes during a measurement remain possible.

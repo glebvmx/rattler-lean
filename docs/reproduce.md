@@ -47,3 +47,34 @@ go run ./cmd/report -dir .deps/my-run
 ```
 
 Choose an available CPU on your host. Use a new output path each time. Do not run a second benchmark concurrently. The [command list](../ci/bench.json), [preflight](../ci/bench-hook.sh) and [runner](../cmd/bench/main.go) are versioned. A failed series keeps its raw samples and cannot produce a valid comparison. To regenerate the published figures offline at the release revision, copy samples.jsonl into an empty directory and run the report command on that directory. The guard script also compares regenerated files byte for byte.
+
+## Mathlib experiment
+
+Start from the same checkout with both pinned installations from above. Put the actual Lean 4.37.1 binary directory first in `PATH` so temporary directories use the same toolchain as the project. Verify the [host record and executable hashes](../results/mathlib/environment.txt) when comparing with the reference. Set `TMPDIR` to an absolute directory on the volume you want to measure. The memory diagnostics need readable Linux `/proc` entries for your own processes.
+
+```sh
+git checkout --detach 92f07bd8d136f3649090b551474bc7b65b70419f
+export BENCH_CPU=11
+mkdir -p .deps/tmp
+export TMPDIR="$PWD/.deps/tmp"
+bash ci/guard.sh
+bash ci/check-lean.sh
+bash ci/check-antt.sh
+flock -n .deps/series.lock bash ci/ablation.sh "$PWD/.deps/new-series"
+(cd .deps/new-series && sha256sum -c SHA256SUMS)
+```
+
+The [driver](../ci/ablation.sh) checks both portable proofs, generates the [paired inputs](../ci/portable-lean.sh), times 200 processes, then [samples memory](../ci/probe-rss.sh) in 24 extra processes. Use a new directory for each run. To inspect the generated proofs independently, run `mkdir .deps/variants && bash ci/portable-lean.sh "$PWD/.deps/variants"`. The bridge is in `.deps/variants/Equivalence.lean`. To check both variants without timing, use `bash ci/check-portable.sh`.
+
+To regenerate the [published comparison](../results/mathlib/summary.md) offline, use a checkout containing the published data. Go reads the raw measurements without invoking either proof assistant.
+
+```sh
+git switch main
+report=$(mktemp -d)
+cp results/mathlib/samples.jsonl "$report/"
+go run ./cmd/ablation-report -dir "$report"
+for f in samples.csv summary.md ablation.svg; do
+  cmp "results/mathlib/$f" "$report/$f"
+done
+(cd results/mathlib && sha256sum -c SHA256SUMS)
+```

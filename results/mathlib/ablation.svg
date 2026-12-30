@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 505" role="img" aria-labelledby="title desc">
+<title id="title">Wall time in milliseconds</title>
+<desc id="desc">Bars show median elapsed time. Dots show p95. Each condition has twenty samples on the same linear scale.</desc>
+<rect width="900" height="505" rx="14" fill="#f8fafc"/>
+<g font-family="system-ui,sans-serif" font-size="16" fill="#142339">
+<text x="24" y="39" font-size="24" font-weight="650">Wall time (ms)</text>
+<text x="875" y="38" text-anchor="end">20 paired rounds</text>
+<g font-size="14" fill="#475569">
+<text x="24" y="77">ID</text><text x="96" y="77">Condition</text>
+<text x="260" y="77">Bar = median · dot = p95</text>
+<text x="762" y="77" text-anchor="end">Median</text><text x="875" y="77" text-anchor="end">p95</text>
+</g>
+<path d="M24 53H875 M24 247H875 M24 405H875 M260 88V485 M460 88V485 M660 88V485" stroke="#dbe3ed"/>
+<g transform="translate(0 110)">
+<text x="24" y="5" font-weight="600">A</text><text x="96" y="5">release/proof</text>
+<rect x="260" y="-8" width="295.836" height="16" rx="2" fill="#1d4ed8"/>
+<line x1="555.836" x2="660.000" stroke="#1d4ed8" stroke-width="2"/>
+<circle cx="660.000" r="5" stroke="white" fill="#1d4ed8"/>
+<g font-family="monospace" text-anchor="end">
+<text x="762" y="5">660.172</text><text x="875" y="5">892.618</text>
+</g></g>
+<g transform="translate(0 149)">
+<text x="24" y="5" font-weight="600">B</text><text x="96" y="5">matched/proof</text>
+<rect x="260" y="-8" width="296.837" height="16" rx="2" fill="#1d4ed8"/>
+<line x1="556.837" x2="607.009" stroke="#1d4ed8" stroke-width="2"/>
+<circle cx="607.009" r="5" stroke="white" fill="#1d4ed8"/>
+<g font-family="monospace" text-anchor="end">
+<text x="762" y="5">662.406</text><text x="875" y="5">774.366</text>
+</g></g>
+<g transform="translate(0 188)">
+<text x="24" y="5" font-weight="600">C</text><text x="96" y="5">core/proof</text>
+<rect x="260" y="-8" width="171.988" height="16" rx="2" fill="#1d4ed8"/>
+<line x1="431.988" x2="466.269" stroke="#1d4ed8" stroke-width="2"/>
+<circle cx="466.269" r="5" stroke="white" fill="#1d4ed8"/>
+<g font-family="monospace" text-anchor="end">
+<text x="762" y="5">383.799</text><text x="875" y="5">460.298</text>
+</g></g>
+<g transform="translate(0 227)">
+<text x="24" y="5" font-weight="600">D</text><text x="96" y="5">antt/proof</text>
+<rect x="260" y="-8" width="33.738" height="16" rx="2" fill="#047857"/>
+<line x1="293.738" x2="301.588" stroke="#047857" stroke-width="2"/>
+<circle cx="301.588" r="5" stroke="white" fill="#047857"/>
+<g font-family="monospace" text-anchor="end">
+<text x="762" y="5">75.288</text><text x="875" y="5">92.806</text>
+</g></g>
+<g transform="translate(0 266)">
+<text x="24" y="5" font-weight="600">A0</text><text x="96" y="5">release/imports</text>
+<rect x="260" y="-8" width="164.385" height="16" rx="2" fill="#1d4ed8"/>
+<line x1="424.385" x2="481.483" stroke="#1d4ed8" stroke-width="2"/>
+<circle cx="481.483" r="5" stroke="white" fill="#1d4ed8"/>
+<g font-family="monospace" text-anchor="end">
+<text x="762" y="5">366.832</text><text x="875" y="5">494.250</text>
+</g></g>
+<g transform="translate(0 305)">
+<text x="24" y="5" font-weight="600">B0</text><text x="96" y="5">matched/imports</text>
+<rect x="260" y="-8" width="167.934" height="16" rx="2" fill="#1d4ed8"/>
+<line x1="427.934" x2="482.076" stroke="#1d4ed8" stroke-width="2"/>
+<circle cx="482.076" r="5" stroke="white" fill="#1d4ed8"/>
+<g font-family="monospace" text-anchor="end">
+<text x="762" y="5">374.752</text><text x="875" y="5">495.572</text>
+</g></g>
+<g transform="translate(0 344)">
+<text x="24" y="5" font-weight="600">C0</text><text x="96" y="5">core/imports</text>
+<rect x="260" y="-8" width="66.059" height="16" rx="2" fill="#1d4ed8"/>
+<line x1="326.059" x2="350.068" stroke="#1d4ed8" stroke-width="2"/>
+<circle cx="350.068" r="5" stroke="white" fill="#1d4ed8"/>
+<g font-family="monospace" text-anchor="end">
+<text x="762" y="5">147.413</text><text x="875" y="5">200.991</text>
+</g></g>
+<g transform="translate(0 383)">
+<text x="24" y="5" font-weight="600">D0</text><text x="96" y="5">antt/imports</text>
+<rect x="260" y="-8" width="15.958" height="16" rx="2" fill="#047857"/>
+<line x1="275.958" x2="277.573" stroke="#047857" stroke-width="2"/>
+<circle cx="277.573" r="5" stroke="white" fill="#047857"/>
+<g font-family="monospace" text-anchor="end">
+<text x="762" y="5">35.611</text><text x="875" y="5">39.215</text>
+</g></g>
+<g transform="translate(0 422)">
+<text x="24" y="5" font-weight="600">Init</text><text x="96" y="5">init/imports</text>
+<rect x="260" y="-8" width="49.956" height="16" rx="2" fill="#64748b"/>
+<line x1="309.956" x2="318.980" stroke="#64748b" stroke-width="2"/>
+<circle cx="318.980" r="5" stroke="white" fill="#64748b"/>
+<g font-family="monospace" text-anchor="end">
+<text x="762" y="5">111.479</text><text x="875" y="5">131.617</text>
+</g></g>
+<g transform="translate(0 461)">
+<text x="24" y="5" font-weight="600">Omega</text><text x="96" y="5">omega/imports</text>
+<rect x="260" y="-8" width="64.567" height="16" rx="2" fill="#64748b"/>
+<line x1="324.567" x2="359.071" stroke="#64748b" stroke-width="2"/>
+<circle cx="359.071" r="5" stroke="white" fill="#64748b"/>
+<g font-family="monospace" text-anchor="end">
+<text x="762" y="5">144.084</text><text x="875" y="5">221.081</text>
+</g></g>
+</g>
+</svg>
