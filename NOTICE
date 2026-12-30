@@ -1,0 +1,15 @@
+rattler-lean
+Copyright 2026 glebvmx
+
+The mathematical specification and AnTT signatures are adapted for standalone
+checking from rattler-stp, Copyright 2026 glebvmx, Apache-2.0.
+https://github.com/glebvmx/rattler-stp/tree/d36007bd3e5a797e890fcc9c6672adee6c872787/convergence
+This project supplies new proof terms and a separate Lean formalization.
+
+Rattle
+Copyright 2026 Anthropic PBC
+This product includes software developed at Anthropic PBC.
+https://github.com/glebvmx/rattler/tree/3237c1496bb7566637d2bacf51c67d8c984d4e56
+
+Lean, Mathlib, AnTT and their dependencies are external. Their respective
+licenses and notices apply to those components. No toolchain is redistributed.
