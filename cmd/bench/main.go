@@ -23,7 +23,9 @@ import (
 )
 
 type recipe struct {
-	Dir    string     `json:"dir"`
+	Dir    string `json:"dir"`
+	env    []string
+	direct []string
 	Cold   [][]string `json:"cold"`
 	Warm   [][]string `json:"warm"`
 	Cached [][]string `json:"cached"`
@@ -35,6 +37,8 @@ func (r recipe) commands(mode string) [][]string {
 		return r.Cold
 	case "warm":
 		return r.Warm
+	case "imports", "proof":
+		return [][]string{r.direct}
 	default:
 		return r.Cached
 	}
@@ -86,9 +90,12 @@ func load(data []byte) (map[string]recipe, error) {
 	return cfg, nil
 }
 
-func measure(dir string, argv []string) (run.Step, error) {
+func measure(r recipe, argv []string) (run.Step, error) {
 	cmd := exec.Command(argv[0], argv[1:]...)
-	cmd.Dir, cmd.Stdout, cmd.Stderr = dir, os.Stdout, os.Stderr
+	cmd.Dir, cmd.Stdout, cmd.Stderr = r.Dir, os.Stdout, os.Stderr
+	if len(r.env) > 0 {
+		cmd.Env = append(cmd.Environ(), r.env...)
+	}
 	start := time.Now()
 	err := cmd.Run()
 	s := run.Step{Wall: time.Since(start).Nanoseconds(), Exit: -1}
@@ -112,7 +119,7 @@ func attempt(s *run.Sample, r recipe, hook string) error {
 	}
 	s.Started, s.Status = time.Now().UTC(), "command_failed"
 	for _, argv := range r.commands(s.Mode) {
-		step, err := measure(r.Dir, argv)
+		step, err := measure(r, argv)
 		s.Steps = append(s.Steps, step)
 		if err != nil {
 			return err
@@ -127,6 +134,12 @@ func attempt(s *run.Sample, r recipe, hook string) error {
 }
 
 func collect(cfg map[string]recipe, hook, out, sha string, rounds int) error {
+	return series(hook, out, sha, rounds, run.PerRound, run.Position, func(s run.Sample) recipe {
+		return cfg[s.Tool]
+	})
+}
+
+func series(hook, out, sha string, rounds, width int, position func(int) (int, string, string), command func(run.Sample) recipe) error {
 	if err := os.MkdirAll(out, 0755); err != nil {
 		return err
 	}
@@ -136,11 +149,11 @@ func collect(cfg map[string]recipe, hook, out, sha string, rounds int) error {
 	}
 	defer f.Close()
 	enc := json.NewEncoder(f)
-	for i := 0; i < rounds*run.PerRound; i++ {
+	for i := 0; i < rounds*width; i++ {
 		s := run.Sample{SourceSHA: sha, Rounds: rounds}
-		s.Round, s.Tool, s.Mode = run.Position(i)
+		s.Round, s.Tool, s.Mode = position(i)
 		log.Printf("round %d/%d %s %s", s.Round, rounds, s.Tool, s.Mode)
-		attemptErr := attempt(&s, cfg[s.Tool], hook)
+		attemptErr := attempt(&s, command(s), hook)
 		if err := enc.Encode(s); err != nil {
 			return err
 		}
@@ -155,14 +168,24 @@ func collect(cfg map[string]recipe, hook, out, sha string, rounds int) error {
 }
 
 func main() {
+	ablation := flag.Bool("ablation", false, "use paired Mathlib and import controls")
 	config := flag.String("config", "ci/bench.json", "JSON recipes for lean and antt")
 	hook := flag.String("hook", "ci/bench-hook.sh", "Bash hook for prepare and verify")
 	out := flag.String("out", "results/run", "output directory without samples.jsonl")
 	n := flag.Int("n", 20, "rounds per tool and mode")
 	sha := flag.String("sha", "", "full source commit SHA")
 	flag.Parse()
-	if runtime.GOOS != "linux" || *n < 1 || *n > math.MaxInt/run.PerRound || !run.SHA.MatchString(*sha) || flag.NArg() != 0 {
+	if runtime.GOOS != "linux" || *n < 1 || *n > math.MaxInt/max(run.PerRound, len(conditions)) || !run.SHA.MatchString(*sha) || flag.NArg() != 0 {
 		log.Fatal("requires Linux, -sha <40 lowercase hex digits> and a positive round count")
+	}
+	if *ablation {
+		if !filepath.IsAbs(os.Getenv("RUN")) || os.Getenv("MATHLIB_PATH") == "" {
+			log.Fatal("use ci/ablation.sh to prepare RUN and MATHLIB_PATH")
+		}
+		if err := series(*hook, *out, *sha, *n, len(conditions), position, experiment); err != nil {
+			log.Fatal(err)
+		}
+		return
 	}
 	data, err := os.ReadFile(*config)
 	if err != nil {

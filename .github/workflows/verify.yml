@@ -33,5 +33,7 @@ jobs:
         run: lake exe cache get Mathlib.Algebra.BigOperators.Group.Finset.Basic
       - name: Check Lean proofs, axioms and five negative controls
         run: bash ci/check-lean.sh
+      - name: Check both portable proofs and equivalence with the released sum
+        run: bash ci/check-portable.sh
       - name: Keep the separate AnTT verdict visible
         run: echo 'AnTT verification is reported separately by the antt/stand commit status.' >> "$GITHUB_STEP_SUMMARY"
