@@ -1,0 +1,38 @@
+-- SPDX-License-Identifier: Apache-2.0
+-- Discard the last rank-zero frame and leave the receiver at two.
+from Prim.Native.Nat use ℕ, zero, suc, ◌+◌, ◌<◌, ◌≤◌
+from native.Bool use eqb
+from stp.Model use Monotone
+from std.Bool use cond
+from std.Path use refl, ◌≡◌
+
+abbrev label : ℕ → ℕ → ℕ
+label t zero = 0
+label t (suc v) = 2
+
+abbrev pending : ℕ → ℕ → ℕ
+pending zero a = cond (eqb a 0) 1 0
+pending (suc t) a = 0
+
+mono : Monotone label
+mono t zero = omega
+mono t (suc v) = omega
+
+-- The boot frame is present, counts are bounded by total pending
+-- frames, and no new send is required. Only last-copy relaxation fails.
+boot : 0 < pending 0 (label 0 0)
+boot = omega
+
+bounded : (t a : ℕ) → pending t a ≤ pending t 0
+bounded zero a = grind_qf
+bounded (suc t) a = omega
+
+no-send : (t : ℕ) → label (suc t) 0 < label t 0 →
+    label (suc t) 0 < label (suc t) 1 → 0 < pending (suc t) (label (suc t) 0)
+no-send t better useful = absurd omega
+
+removed : pending 1 (label 0 0) ≡ 0
+removed = refl
+
+bad-drop : label 1 1 ≤ label 0 0 + 1
+bad-drop = omega (mono 0 1, boot, bounded 0 0, removed)

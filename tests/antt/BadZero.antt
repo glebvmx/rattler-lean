@@ -1,0 +1,11 @@
+-- SPDX-License-Identifier: Apache-2.0
+-- A zero-cost edge from a bridge back to itself preserves the rank.
+from Prim.Native.Nat use ◌+◌, ◌<◌
+from stp.Model use rank
+from std.Path use refl, ◌≡◌
+
+via-self : rank 0 0 ≡ rank 0 0 + 0
+via-self = refl
+
+bad-zero : rank 0 0 < rank 0 0
+bad-zero = omega via-self

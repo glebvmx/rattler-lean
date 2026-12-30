@@ -1,0 +1,32 @@
+-- SPDX-License-Identifier: Apache-2.0
+-- The sender worsens from 0 to 1. The original frame remains in flight.
+from Prim.Native.Nat use ℕ, zero, suc, ◌+◌, ◌<◌
+from native.Bool use eqb
+from stp.Model use Cable
+from std.Bool use cond
+
+abbrev label : ℕ → ℕ → ℕ
+label zero zero = 0
+label (suc t) zero = 1
+label t (suc v) = 3
+
+abbrev pending : ℕ → ℕ → ℕ
+pending t a = cond (eqb a 0) 1 0
+
+-- All four local cable conditions still hold, since the sender never
+-- improves and the last copy of the old frame never leaves.
+channel : Cable label (λ t. 1) pending 0 1 1
+channel =
+  (omega, (λ t a. grind_qf), no-send, (λ t a live gone. absurd omega))
+  where
+    no-send : (t : ℕ) → label (suc t) 0 < label t 0 →
+        label (suc t) 0 < label (suc t) 1 → 0 < pending (suc t) (label (suc t) 0)
+    no-send zero better useful = absurd omega
+    no-send (suc t) better useful = absurd omega
+
+useful : label 1 0 + 1 < label 1 1
+useful = omega
+
+-- Without monotonicity the useful current label need not be pending.
+bad-rise : 0 < pending 1 (label 1 0)
+bad-rise = omega (channel.0, useful)

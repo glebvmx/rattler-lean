@@ -1,0 +1,14 @@
+{
+  "lean": {
+    "dir":"lean",
+    "cold":[["lean","-j1","-o","$RUN/obj/STP/Model.olean","STP/Model.lean"],["lean","-j1","-o","$RUN/obj/STP/Proof.olean","STP/Proof.lean"]],
+    "warm":[["lean","-j1","-o","$RUN/obj/STP/Proof.olean","STP/Proof.lean"]],
+    "cached":[["lake","build","STP.Proof"]]
+  },
+  "antt": {
+    "dir":"$RUN/antt",
+    "cold":[["antt","check","-j","1","src"]],
+    "warm":[["antt","check","-j","1","src"]],
+    "cached":[["antt","check","-j","1","src"]]
+  }
+}

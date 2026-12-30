@@ -1,0 +1,131 @@
+-- SPDX-License-Identifier: Apache-2.0
+-- Bridges 0 and 1 start with self-announcements in opposite directions.
+-- The first frame improves 1. The stale reverse announcement drains next.
+from Prim.Native.Nat use ℕ, zero, suc, ◌+◌, ◌<◌, ◌≤◌
+from native.Bool use eqb
+from std.Bool use cond
+from std.Logic use inl, inr
+from std.Path use refl, ◌≡◌
+from stp.Model use Absorbing, Cables, Closed, Delivery, Monotone, Origins, Walk, potential, rank, weight
+from stp.Proof use converges
+
+data Link : ℕ → ℕ → ℕ → Type 0 where
+  outbound : Link 0 1 1
+  inbound : Link 1 0 1
+
+-- Other naturals are isolated, with constant zero label and distance.
+abbrev pub mass : ℕ → ℕ
+mass zero = 4294967296
+mass (suc t) = 1
+
+abbrev pub label : ℕ → ℕ → ℕ
+label t zero = 0
+label t (suc zero) = mass t
+label t (suc (suc v)) = 0
+
+abbrev pub queue : ℕ → ℕ
+queue zero = 2
+queue (suc zero) = 1
+queue (suc (suc t)) = 0
+
+abbrev distance : ℕ → ℕ
+distance zero = 0
+distance (suc zero) = 1
+distance (suc (suc v)) = 0
+
+abbrev forward : ℕ → ℕ → ℕ
+forward zero a = cond (eqb a 0) 1 0
+forward (suc t) a = 0
+
+abbrev backward : ℕ → ℕ → ℕ
+backward zero a = cond (eqb a 4294967296) 1 0
+backward (suc zero) a = cond (eqb a 4294967296) 1 0
+backward (suc (suc t)) a = 0
+
+bounds-out : (t a : ℕ) → forward t a ≤ queue t
+bounds-out zero a = grind_qf
+bounds-out (suc t) a = omega
+
+bounds-in : (t a : ℕ) → backward t a ≤ queue t
+bounds-in zero a = grind_qf
+bounds-in (suc zero) a = grind_qf
+bounds-in (suc (suc t)) a = omega
+
+feasible : (u v w : ℕ) → Link u v w → distance v ≤ distance u + w
+feasible u v w outbound = omega
+feasible u v w inbound = omega
+
+steps : Delivery label mass queue
+steps zero active = (1, 0, 1, 0, 0, 1, 0, refl, refl, refl, refl, omega, omega, refl)
+steps (suc zero) active = (0, 1, 0, 0, 0, 0, 0, refl, refl, refl, refl, omega, omega, refl)
+steps (suc (suc t)) active = absurd omega
+
+idle : Absorbing queue
+idle zero empty = absurd omega
+idle (suc t) empty = refl
+
+mono : Monotone label
+mono t zero = omega
+mono zero (suc zero) = omega
+mono (suc t) (suc zero) = omega
+mono t (suc (suc v)) = omega
+
+sources : Origins Link label
+sources t zero = inl refl
+sources zero (suc zero) = inr (0, 1, outbound, omega)
+sources (suc t) (suc zero) = inl refl
+sources t (suc (suc v)) = inl refl
+
+channels : Cables Link label queue
+channels u v w outbound =
+  (forward, (omega, bounds-out, (λ t better useful. absurd omega), (λ t a live gone. omega)))
+channels u v w inbound =
+  (backward, (omega, bounds-in, (λ t better useful. absurd omega), (λ t a live gone. omega)))
+
+initial : (v : ℕ) → distance v ≤ label 0 v
+initial zero = omega
+initial (suc zero) = omega
+initial (suc (suc v)) = omega
+
+route : Walk Link (λ k. k) (λ k. 1) 1
+route zero valid = outbound
+route (suc k) valid = absurd omega
+
+-- The general bound is far larger than this trace needs.
+pub settled : (queue 2 ≡ 0) × (label 2 1 ≡ rank 0 1)
+settled = (refl, refl)
+
+pub two-bridge : (t : ℕ) → potential (mass 0) (queue 0) ≤ t →
+    (queue t ≡ 0) × (label t 1 ≡ rank 0 1)
+two-bridge t later =
+  converges Link label mass queue distance (λ k. k) (λ k. 1) 1 0 t
+    steps idle mono sources channels feasible initial route refl refl later
+
+-- Static certificates only. The edge relation distinguishes weights
+-- but does not identify two physical ports with the same triple.
+pub data Offers : ℕ → ℕ → ℕ → Type 0 where
+  first : Offers 0 1 1
+  second : Offers 1 2 1
+  direct : Offers 0 2 2
+  dearer : Offers 0 2 3
+
+closed : Closed Offers (λ v. v)
+closed u v w first = omega
+closed u v w second = omega
+closed u v w direct = omega
+closed u v w dearer = omega
+
+via : Walk Offers (λ k. k) (λ k. 1) 2
+via zero valid = first
+via (suc zero) valid = second
+via (suc (suc k)) valid = absurd omega
+
+pub triangle : Closed Offers (λ v. v) × Walk Offers (λ k. k) (λ k. 1) 2 ×
+    Offers 0 2 2 × (weight (λ k. 1) 2 ≡ 2)
+triangle = (closed, via, direct, refl)
+
+pub parallel : Offers 0 2 2 × Offers 0 2 3 × (rank 0 2 < rank 0 3)
+parallel = (direct, dearer, omega)
+
+pub boundary : rank 0 4294967295 < rank 1 0
+boundary = omega

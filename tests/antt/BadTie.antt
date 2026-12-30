@@ -1,0 +1,12 @@
+-- SPDX-License-Identifier: Apache-2.0
+-- Permit a send without an improvement. The queue remains at one.
+from Prim.Native.Nat use ◌<◌
+from stp.Model use accounts, potential, rank
+from std.Bool use false
+from std.Path use refl, ◌≡◌
+
+guard-rejects : accounts 0 0 0 0 1 1 1 ≡ false
+guard-rejects = refl
+
+bad-tie : potential (rank 0 0) 1 < potential (rank 0 0) 1
+bad-tie = omega

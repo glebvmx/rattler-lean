@@ -1,0 +1,37 @@
+name: Verify STP
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16
+        with:
+          go-version: '1.27.5'
+          cache: false
+      - name: Check sources, automation and published measurements
+        run: bash ci/guard.sh
+      - name: Install pinned Lean and Lake
+        run: |
+          cd "$RUNNER_TEMP"
+          curl -fsSL --retry 3 -o lean.tar.zst https://github.com/leanprover/lean4/releases/download/v4.37.1/lean-4.37.1-linux.tar.zst
+          echo 'dd354d8f12414de3ca9c53290c70c38f4272bd6d6c9b659da24fd3438873bea1  lean.tar.zst' | sha256sum -c -
+          mkdir lean
+          tar -xf lean.tar.zst --strip-components=1 -C lean
+          echo "$RUNNER_TEMP/lean/bin" >> "$GITHUB_PATH"
+      - name: Prepare Mathlib
+        working-directory: lean
+        run: lake exe cache get Mathlib.Algebra.BigOperators.Group.Finset.Basic
+      - name: Check Lean proofs, axioms and five negative controls
+        run: bash ci/check-lean.sh
+      - name: Keep the separate AnTT verdict visible
+        run: echo 'AnTT verification is reported separately by the antt/stand commit status.' >> "$GITHUB_STEP_SUMMARY"
