@@ -9,7 +9,7 @@
 
 AnTT results apply only to the stated properties and assumptions. Full compiler correctness remains open.
 
-[Русский](README.ru.md) · [Theorem](docs/theorem.md) · [Results](results/v0.1.0/summary.md) · [Mathlib experiment](docs/mathlib.md) · [Reproduce](docs/reproduce.md) · [Trust and review](docs/comparison.md)
+[Theorem](docs/theorem.md) · [Results](results/v0.1.0/summary.md) · [Mathlib experiment](docs/mathlib.md) · [Reproduce](docs/reproduce.md) · [Trust and review](docs/comparison.md)
 
 **How many successful deliveries can a static STP network make before its queues must be empty?** We checked the same conditional bound in [Lean 4 with Mathlib](lean/STP/Proof.lean#L97) and [AnTT](antt/src/Proof.antt#L79). Both proofs also recover the exact rank at the end of a certified path.
 
