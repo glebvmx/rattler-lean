@@ -2,11 +2,13 @@
 
 Use Linux x86-64, Bash, Git, curl, zstd, GNU coreutils, util-linux and Go 1.24 or later. Start in a clean checkout on a trusted volume with a separate temporary directory. Keep dependencies and credentials apart. The commands below use the release source. For timings use the exact revision in [the report](../results/v0.1.0/summary.md).
 
+The repository name is `stp-lean`. The [Go module](../go.mod) and the source and measurement revisions retain their original identities. Keep the module path when importing the tools.
+
 ## Lean
 
 ```sh
-git clone https://github.com/glebvmx/rattler-lean.git
-cd rattler-lean
+git clone https://github.com/glebvmx/stp-lean.git
+cd stp-lean
 git checkout --detach v0.1.0
 mkdir -p .deps/lean
 curl -fLSs --retry 3 -o .deps/lean.tar.zst https://github.com/leanprover/lean4/releases/download/v4.37.1/lean-4.37.1-linux.tar.zst

@@ -62,4 +62,4 @@ Without Mathlib, Lean took **5.10×** as long and reached **7.02×** the RSS. Mu
 
 GitHub Actions checks Lean, the Go tools and the published report. The separate `antt/stand` commit status covers the pinned AnTT check. The reference binaries are private. [Source reproduction](docs/reproduce.md) is a separate experiment.
 
-Based on [rattler-stp](https://github.com/glebvmx/rattler-stp/tree/d36007bd3e5a797e890fcc9c6672adee6c872787/convergence) and [Qedran](https://github.com/glebvmx/rattler). [Apache-2.0](LICENSE) · [Attribution](NOTICE)
+Based on [STP](https://github.com/glebvmx/rattler-stp/tree/d36007bd3e5a797e890fcc9c6672adee6c872787/convergence) and [Qedran](https://github.com/glebvmx/rattler). [Apache-2.0](LICENSE) · [Attribution](NOTICE)
