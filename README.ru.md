@@ -1,4 +1,13 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/qedran-dark.svg">
+  <img src="assets/qedran-light.svg" width="360" alt="QEDRAN — Quod Erat Demonstrandum.">
+</picture>
+
 # Перекрёстная проверка Spanning Tree Protocol в Lean 4 и AnTT
+
+[Qedran](https://github.com/glebvmx/rattler) · **Designed for AI. Verified by mathematics.**
+
+Результаты AnTT ограничены указанными свойствами и допущениями. Полная корректность компилятора остаётся открытым вопросом.
 
 [English](README.md) · [Формулировка](docs/theorem.md) · [Замеры v0.1.0](results/v0.1.0/summary.md) · [Вклад Mathlib](docs/mathlib.md) · [Воспроизведение](docs/reproduce.md) · [Аудит](docs/comparison.md)
 
@@ -55,4 +64,4 @@ $$
 
 GitHub Actions проверяет Lean, инструменты Go и воспроизводимость отчёта. Отдельный статус коммита `antt/stand` отражает результат проверки AnTT на стенде. Эталонные бинарники закрыты. Для независимой проверки из публичных исходников предусмотрена [отдельная инструкция](docs/reproduce.md).
 
-Исходная модель взята из [rattler-stp](https://github.com/glebvmx/rattler-stp/tree/d36007bd3e5a797e890fcc9c6672adee6c872787/convergence). [Rattler](https://github.com/glebvmx/rattler) · [Apache-2.0](LICENSE) · [Атрибуция](NOTICE)
+Исходная модель взята из [rattler-stp](https://github.com/glebvmx/rattler-stp/tree/d36007bd3e5a797e890fcc9c6672adee6c872787/convergence). [Qedran](https://github.com/glebvmx/rattler) · [Apache-2.0](LICENSE) · [Атрибуция](NOTICE)

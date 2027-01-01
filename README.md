@@ -1,4 +1,13 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/qedran-dark.svg">
+  <img src="assets/qedran-light.svg" width="360" alt="QEDRAN — Quod Erat Demonstrandum.">
+</picture>
+
 # Cross-Verification of Spanning Tree Protocol with Lean 4 and AnTT
+
+[Qedran](https://github.com/glebvmx/rattler) · **Designed for AI. Verified by mathematics.**
+
+AnTT results apply only to the stated properties and assumptions. Full compiler correctness remains open.
 
 [Русский](README.ru.md) · [Theorem](docs/theorem.md) · [Results](results/v0.1.0/summary.md) · [Mathlib experiment](docs/mathlib.md) · [Reproduce](docs/reproduce.md) · [Trust and review](docs/comparison.md)
 
@@ -53,4 +62,4 @@ Without Mathlib, Lean took **5.10×** as long and reached **7.02×** the RSS. Mu
 
 GitHub Actions checks Lean, the Go tools and the published report. The separate `antt/stand` commit status covers the pinned AnTT check. The reference binaries are private. [Source reproduction](docs/reproduce.md) is a separate experiment.
 
-Based on [rattler-stp](https://github.com/glebvmx/rattler-stp/tree/d36007bd3e5a797e890fcc9c6672adee6c872787/convergence) and [Rattler](https://github.com/glebvmx/rattler). [Apache-2.0](LICENSE) · [Attribution](NOTICE)
+Based on [rattler-stp](https://github.com/glebvmx/rattler-stp/tree/d36007bd3e5a797e890fcc9c6672adee6c872787/convergence) and [Qedran](https://github.com/glebvmx/rattler). [Apache-2.0](LICENSE) · [Attribution](NOTICE)
